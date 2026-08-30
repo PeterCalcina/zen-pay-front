@@ -1,0 +1,54 @@
+:host {
+  display: block;
+}
+
+.ui-check {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3rem;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #44403c;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ui-check:disabled {
+  cursor: default;
+  color: #78716c;
+}
+
+.ui-check-box {
+  position: relative;
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+  border: 2px solid #a8a29e;
+  border-radius: 0.35rem;
+  background: #fff;
+}
+
+.ui-check-box.is-on {
+  border-color: #047857;
+  background: #047857;
+}
+
+.ui-check-box.is-on::after {
+  content: '';
+  position: absolute;
+  top: 0.05rem;
+  left: 0.32rem;
+  width: 0.28rem;
+  height: 0.55rem;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.ui-check-text {
+  font-size: 1rem;
+}

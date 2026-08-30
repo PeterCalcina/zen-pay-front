@@ -1,0 +1,10 @@
+.ui-float {
+  position: fixed;
+  inset: unset;
+  margin: 0;
+  overflow: auto;
+  border: 1px solid #e7e5e4;
+  border-radius: 1.25rem;
+  background: #fff;
+  box-shadow: 0 16px 40px rgb(28 25 23 / 16%);
+}

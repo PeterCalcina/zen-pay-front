@@ -1,0 +1,47 @@
+:host {
+  display: block;
+}
+
+.ui-stepper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ui-stepper-btn {
+  width: 3.5rem;
+  min-height: 3rem;
+  border: 0;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 1px 2px rgb(28 25 23 / 8%);
+  color: #1c1917;
+  font: inherit;
+  font-size: 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ui-stepper-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.ui-stepper-btn:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.ui-stepper-value {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  margin: 0;
+  border: 1px solid #e7e5e4;
+  border-radius: 1rem;
+  background: #fff;
+  color: #1c1917;
+  font-size: 1.25rem;
+  font-weight: 600;
+}

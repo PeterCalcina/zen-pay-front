@@ -1,0 +1,57 @@
+:host {
+  display: block;
+}
+
+.ui-switch {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3rem;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #44403c;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ui-switch:disabled {
+  cursor: default;
+  color: #78716c;
+}
+
+.ui-switch-track {
+  position: relative;
+  width: 2.75rem;
+  height: 1.6rem;
+  flex-shrink: 0;
+  border-radius: 999px;
+  background: #e7e5e4;
+  transition: background 0.16s ease;
+}
+
+.ui-switch-track.is-on {
+  background: #047857;
+}
+
+.ui-switch-knob {
+  position: absolute;
+  top: 0.18rem;
+  left: 0.18rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgb(28 25 23 / 20%);
+  transition: transform 0.16s ease;
+}
+
+.ui-switch-track.is-on .ui-switch-knob {
+  transform: translateX(1.15rem);
+}
+
+.ui-switch-text {
+  font-size: 1rem;
+}

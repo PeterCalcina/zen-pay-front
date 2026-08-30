@@ -1,0 +1,16 @@
+@import './ui-control.css';
+
+:host {
+  display: block;
+}
+
+.ui-input {
+  appearance: none;
+}
+
+.ui-input[type='search'] {
+  padding-inline-start: 2.5rem;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%2378716c' stroke-width='2'><circle cx='9' cy='9' r='6'/><path d='M14 14 18 18'/></svg>");
+  background-repeat: no-repeat;
+  background-position: 0.85rem 50%;
+}

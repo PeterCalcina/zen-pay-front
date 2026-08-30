@@ -1,0 +1,55 @@
+@import './ui-control.css';
+@import './ui-float.css';
+
+:host {
+  display: block;
+}
+
+.ui-select-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ui-select-empty {
+  color: #a8a29e;
+}
+
+.ui-select-caret {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+  color: #44403c;
+}
+
+.ui-select-panel {
+  list-style: none;
+  padding: 0.4rem;
+}
+
+.ui-select-option {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.55rem 0.85rem;
+  border: 0;
+  border-radius: 0.85rem;
+  background: transparent;
+  color: #1c1917;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ui-select-option:hover {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.ui-select-option.is-selected {
+  background: #047857;
+  color: #fff;
+}

@@ -1,3 +1,157 @@
-/* You can add global styles to this file, and also import other style files */
-
 @import 'tailwindcss';
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #f5f5f4;
+  color: #1c1917;
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.page {
+  @apply mx-auto max-w-3xl px-4 pb-28 pt-6 md:max-w-5xl md:px-8 md:pb-10;
+}
+
+.lbl {
+  @apply mb-1 block text-sm font-medium text-stone-700;
+}
+
+.btn-primary {
+  @apply relative min-h-12 overflow-hidden rounded-2xl bg-emerald-700 px-4 text-base font-semibold text-white transition active:scale-95 disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply relative min-h-12 overflow-hidden rounded-2xl bg-white px-4 text-base font-semibold text-stone-800 shadow-sm transition active:scale-95 disabled:opacity-50;
+}
+
+.card-link {
+  @apply flex min-h-20 items-center justify-between gap-4 rounded-3xl bg-white px-5 py-4 shadow-sm transition active:scale-[0.98];
+}
+
+.fab {
+  @apply fixed right-4 bottom-24 z-30 min-h-12 overflow-hidden rounded-full bg-emerald-700 px-5 text-base font-semibold text-white shadow-lg transition active:scale-95 disabled:opacity-40 md:right-8 md:bottom-8;
+}
+
+.btn-fill {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 999px;
+  padding: 0.35rem 0.7rem;
+  margin: -0.35rem -0.4rem;
+}
+
+.btn-primary,
+.btn-secondary,
+.fab {
+  isolation: isolate;
+}
+
+.btn-primary::before,
+.btn-secondary::before,
+.fab::before,
+.btn-fill::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 0;
+  z-index: -1;
+  pointer-events: none;
+  transition: width 0.28s ease;
+}
+
+.btn-primary::before,
+.fab::before {
+  background: rgb(255 255 255 / 0.18);
+}
+
+.btn-secondary::before {
+  background: rgb(4 120 87 / 0.12);
+}
+
+.btn-fill::before {
+  background: color-mix(in srgb, currentColor 14%, transparent);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn-primary:hover:not(:disabled)::before,
+  .btn-secondary:hover:not(:disabled)::before,
+  .fab:hover:not(:disabled)::before,
+  .btn-fill:hover:not(:disabled)::before {
+    width: 100%;
+  }
+}
+
+.btn-primary:active:not(:disabled)::before,
+.btn-secondary:active:not(:disabled)::before,
+.fab:active:not(:disabled)::before,
+.btn-fill:active:not(:disabled)::before,
+.btn-primary:focus-visible:not(:disabled)::before,
+.btn-secondary:focus-visible:not(:disabled)::before,
+.fab:focus-visible:not(:disabled)::before,
+.btn-fill:focus-visible:not(:disabled)::before {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  a,
+  button,
+  .card-link,
+  .fab,
+  .btn-primary,
+  .btn-secondary,
+  .btn-fill,
+  label,
+  select,
+  summary,
+  ui-check,
+  ui-switch,
+  [role='button'],
+  [role='checkbox'],
+  [role='switch'] {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  .fab:disabled,
+  .btn-primary:disabled,
+  .btn-secondary:disabled {
+    cursor: default;
+  }
+}
+
+.sheet-panel {
+  animation: sheet-up 0.22s ease-out;
+}
+
+@keyframes sheet-up {
+  from {
+    transform: translateY(16px);
+    opacity: 0.6;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@media (min-width: 768px) {
+  @keyframes sheet-up {
+    from {
+      transform: scale(0.98);
+      opacity: 0.6;
+    }
+    to {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+}
